@@ -1,0 +1,1 @@
+To Run Allure => allure serve bin\Debug\net8.0\allure-results

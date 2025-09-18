@@ -1,0 +1,19 @@
+﻿{
+  "name": "OmarHamza",
+  "email": "omar@test.com",
+  "password": "Test@123",
+  "title": "Mr",
+  "birth_date": "07",
+  "birth_month": "08",
+  "birth_year": "1998",
+  "firstname": "Omar",
+  "lastname": "Hamza",
+  "company": "BanqueMisr",
+  "address1": "123 Main Street",
+  "address2": "Apt 4B",
+  "country": "Egypt",
+  "zipcode": "110001",
+  "state": "Giza",
+  "city": "Dokki",
+  "mobile_number": "9876543210"
+}
